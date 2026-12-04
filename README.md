@@ -95,11 +95,6 @@
 <div align="center">
 
 <!-- activity:START -->
-- [Eric-Terminal pushed ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/compare/e70ddedf26...61698213dc)
-- [Eric-Terminal pushed ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/compare/e70ddedf26...61698213dc)
-- [Eric-Terminal pushed ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/compare/1374e46246...e70ddedf26)
-- [Eric-Terminal pushed cf-astro-blog](https://github.com/Eric-Terminal/cf-astro-blog/compare/cf4da6f3fe...e582abae34)
-- [Eric-Terminal pushed ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/compare/6421de6a56...1374e46246)
 <!-- activity:END -->
 
 </div>
@@ -118,13 +113,8 @@
 
 ### GPG 公钥
 
-我用 Ed25519 签署 Git 提交。给我发加密消息时，两把公钥都支持 Kyber-1024 + X448 混合加密。[博客联系页](https://blog.ericterminal.com/blog/contact.md)也公布了这两把公钥。
-
-#### Ed25519（Git 提交签名）
-
-主密钥指纹 `DDFF BE9D 6D4A DA9C D70B C36D 8C9D D07C 93ED F17F`
-
-已添加混合加密子密钥，原有的 X25519 加密子密钥也可继续使用。如果你之前导入过这把公钥，重新导入即可获取新子密钥。
+#### Primary (Standard / Git Commit Signing - Ed25519 + Kyber-1024):
+* **Fingerprint:** `DDFF BE9D 6D4A DA9C D70B C36D 8C9D D07C 93ED F17F`
 
 <details>
 <summary>展开 Ed25519 公钥</summary>
@@ -204,9 +194,8 @@ nWgB
 
 </details>
 
-#### Ed448
-
-主密钥指纹 `81DC FE4D 6FAB 6E70 AC1A DDF1 BD0A B3DF B9FA 1221 A87E 05D4 43FF 9995 FA98 0F8B`
+#### Next-Gen (Post-Quantum Ready - Ed448 + Kyber-1024/X448):
+* **Fingerprint:** `81DC FE4D 6FAB 6E70 AC1A DDF1 BD0A B3DF B9FA 1221 A87E 05D4 43FF 9995 FA98 0F8B`
 
 <details>
 <summary>展开 Ed448 公钥</summary>
