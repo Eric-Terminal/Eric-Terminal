@@ -116,13 +116,13 @@
 
 ---
 
-### GPG 公钥
+### OpenPGP 公钥
 
-#### Primary (Standard / Git Commit Signing - Ed25519 + Kyber-1024):
+#### OpenPGP v4 (RFC 4880) · Primary · Git Signing
 * **Fingerprint:** `DDFF BE9D 6D4A DA9C D70B C36D 8C9D D07C 93ED F17F`
 
 <details>
-<summary>展开 Ed25519 公钥</summary>
+<summary>展开 OpenPGP v4 (Ed25519) 公钥</summary>
 
 ```text
 -----BEGIN PGP PUBLIC KEY BLOCK-----
@@ -199,11 +199,11 @@ nWgB
 
 </details>
 
-#### Next-Gen (Post-Quantum Ready - Ed448 + Kyber-1024/X448):
+#### LibrePGP v5 · Post-Quantum · Kyber-1024 + X448
 * **Fingerprint:** `81DC FE4D 6FAB 6E70 AC1A DDF1 BD0A B3DF B9FA 1221 A87E 05D4 43FF 9995 FA98 0F8B`
 
 <details>
-<summary>展开 Ed448 公钥</summary>
+<summary>展开 LibrePGP v5 (Ed448) 公钥</summary>
 
 ```text
 -----BEGIN PGP PUBLIC KEY BLOCK-----
@@ -278,6 +278,61 @@ FR/lvG7zkX9oX1g0iMq+JOfF9imJRFk9si0tamQEfb43FdNFJG2AoVn1k6hsiGVR
 nIABxAwefn2jpR0Zk8Jh/ddFvr8dCqGxKeih9ymvX4KTna62j6ffXHwXIefSnjTO
 +tVso+vU3Abgr7gyAA==
 =1BVq
+-----END PGP PUBLIC KEY BLOCK-----
+```
+
+</details>
+
+#### OpenPGP v6 (RFC 9580) · Next-Gen · Ed448 + X448
+* **Fingerprint:** `05A0 D357 4B09 3D80 5C8C 5429 AD8B 746F 67A0 2909 AE4E 065E D2F9 86A6 F4DE A797`
+
+<details>
+<summary>展开 OpenPGP v6 (Ed448) 公钥</summary>
+
+```text
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+Comment: 05A0 D357 4B09 3D80 5C8C 5429 AD8B 746F  67A0 2909 AE4E 065E D2F9 86A6 F4DE A797
+Comment: Eric-Terminal <admin@ericterminal.com>
+
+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
+SjswrgMYV/qO+iYfEwA=
+=zTms
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
