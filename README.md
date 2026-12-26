@@ -95,11 +95,11 @@
 <div align="center">
 
 <!-- activity:START -->
+- [Eric-Terminal starred termux/termux-app](https://github.com/termux/termux-app)
 - [Eric-Terminal starred sienori/Tab-Session-Manager](https://github.com/sienori/Tab-Session-Manager)
 - [Eric-Terminal pushed cf-astro-blog](https://github.com/Eric-Terminal/cf-astro-blog/compare/57cfc94c74...cc31b505e8)
 - [Eric-Terminal pushed cf-astro-blog](https://github.com/Eric-Terminal/cf-astro-blog/compare/cbb97d2cd1...57cfc94c74)
 - [Eric-Terminal starred Ikaleio/dubias](https://github.com/Ikaleio/dubias)
-- [Eric-Terminal pushed ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/compare/c2dad3e770...0c23a52e8b)
 <!-- activity:END -->
 
 </div>
