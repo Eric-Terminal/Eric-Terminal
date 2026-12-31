@@ -95,11 +95,11 @@
 <div align="center">
 
 <!-- activity:START -->
+- [Eric-Terminal opened an issue in antigravity-cli](https://github.com/google-antigravity/antigravity-cli/issues/2996)
+- [Eric-Terminal pushed dotfiles](https://github.com/Eric-Terminal/dotfiles/compare/882cd2eb3d...0ca2756063)
 - [Eric-Terminal pushed dotfiles](https://github.com/Eric-Terminal/dotfiles/compare/10503794ba...882cd2eb3d)
 - [Eric-Terminal starred devhunk/kugou-ai-proxy](https://github.com/devhunk/kugou-ai-proxy)
 - [Eric-Terminal pushed ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/compare/423dedcb00...24e88009e2)
-- [Eric-Terminal pushed ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/compare/423dedcb00...24e88009e2)
-- [Eric-Terminal pushed discord-originals](https://github.com/Eric-Terminal/discord-originals/compare/a77d572115...287d760e07)
 <!-- activity:END -->
 
 </div>
