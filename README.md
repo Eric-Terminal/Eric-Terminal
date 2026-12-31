@@ -95,11 +95,11 @@
 <div align="center">
 
 <!-- activity:START -->
-- [Eric-Terminal opened an issue in antigravity-cli](https://github.com/google-antigravity/antigravity-cli/issues/2996)
-- [Eric-Terminal pushed dotfiles](https://github.com/Eric-Terminal/dotfiles/compare/882cd2eb3d...0ca2756063)
-- [Eric-Terminal pushed dotfiles](https://github.com/Eric-Terminal/dotfiles/compare/10503794ba...882cd2eb3d)
-- [Eric-Terminal starred devhunk/kugou-ai-proxy](https://github.com/devhunk/kugou-ai-proxy)
-- [Eric-Terminal pushed ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/compare/423dedcb00...24e88009e2)
+- [Eric-Terminal opened a pull request in iTerm2-shell-integration](https://github.com/gnachman/iTerm2-shell-integration/pull/23)
+- [Eric-Terminal forked Eric-Terminal/iTerm2-shell-integration from gnachman/iTerm2-shell-integration](https://github.com/Eric-Terminal/iTerm2-shell-integration)
+- [Eric-Terminal commented on an issue in ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/issues/187#issuecomment-8256294750)
+- [Eric-Terminal closed an issue in ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/issues/187)
+- [Eric-Terminal closed an issue in ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/issues/186)
 <!-- activity:END -->
 
 </div>
