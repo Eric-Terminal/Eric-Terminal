@@ -95,11 +95,11 @@
 <div align="center">
 
 <!-- activity:START -->
-- [Eric-Terminal opened a pull request in iTerm2-shell-integration](https://github.com/gnachman/iTerm2-shell-integration/pull/23)
-- [Eric-Terminal forked Eric-Terminal/iTerm2-shell-integration from gnachman/iTerm2-shell-integration](https://github.com/Eric-Terminal/iTerm2-shell-integration)
-- [Eric-Terminal pushed agent-sandbox-gateway](https://github.com/Eric-Terminal/agent-sandbox-gateway/compare/8878f18f09...9f4c2bcf6d)
-- [Eric-Terminal pushed agent-sandbox-gateway](https://github.com/Eric-Terminal/agent-sandbox-gateway/compare/7b1536eb2a...8878f18f09)
-- [Eric-Terminal commented on an issue in ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/issues/187#issuecomment-8256294750)
+- [Eric-Terminal pushed ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/compare/3b1e3fd9b8...cdadbdfc7e)
+- [Eric-Terminal closed an issue in ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/issues/191)
+- [Eric-Terminal commented on an issue in ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/issues/191#issuecomment-8278761264)
+- [Eric-Terminal closed an issue in ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/issues/190)
+- [Eric-Terminal commented on an issue in ETOS-LLM-Studio](https://github.com/Eric-Terminal/ETOS-LLM-Studio/issues/190#issuecomment-8278760424)
 <!-- activity:END -->
 
 </div>
